@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://github.com/ethical-tool.png" alt="Ethical-Unsensord-Ai Logo" width="180">
+<img src="https://github.com/ethical-security-organization.png" alt="Ethical-Unsensord-Ai Logo" width="180">
 
 # Ethical-Uncensored-AI
 
