@@ -199,7 +199,7 @@ Ethical-Uncensored-AI/
 
 ## 👨‍💻 Maintainer
 
-**ethical-tool**
+**Ethical Security**
 
 GitHub: https://github.com/ethical-security-support
 
