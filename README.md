@@ -201,18 +201,18 @@ Ethical-Uncensored-AI/
 
 **ethical-tool**
 
-GitHub: https://github.com/ethical-tool
+GitHub: https://github.com/ethical-security-support
 
 ---
 
 <div align="center">
 
-<img src="https://github.com/ethical-tool.png" width="80" alt="ethical-tool">
+<img src="https://github.com/ethical-security-organization.png" width="80" alt="ethical-security">
 
 ### Ethical-Unsensord-Ai
 
 **Discover AI. Explore Models. Build Responsibly.**
 
-Maintained with ❤️ by [ethical-tool](https://github.com/ethical-tool)
+Maintained with ❤️ by [ethical-security](https://github.com/ethical-security-organization)
 
 </div>
