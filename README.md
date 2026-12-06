@@ -53,6 +53,7 @@ Explore online AI assistants and chat platforms.
 | **HuggingChat** | Explore hosted open models. | [Visit](https://huggingface.co/chat/) |
 | **Grok** | General-purpose AI assistant. | [Visit](https://grok.com/) |
 | **Poe** | Access different AI models and bots. | [Visit](https://poe.com/) |
+| **StudyArena** | Compare three AI answers to the same study question and vote to reveal the models. Free account required. | [Visit](https://studyarena.com) |
 | **Duck.ai** | Privacy-oriented AI chat experience. | [Visit](https://duck.ai/) |
 | **Mistral Le Chat** | AI assistant powered by Mistral models. | [Visit](https://chat.mistral.ai/) |
 | **DeepSeek** | AI chat and reasoning platform. | [Visit](https://chat.deepseek.com/) |
